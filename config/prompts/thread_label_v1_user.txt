@@ -1,0 +1,19 @@
+Classify the following forum post based on its content, its title and the sub-forum it was posted in.
+
+Work through these steps:
+1. Summarise what the post is about, using the sub-forum and the title as context.
+2. Decide whether the post promotes, facilitates or discusses criminal behaviour.
+3. Evaluate which of these categories fits:
+   - crime: the post promotes, sells, solicits or exchanges illegal goods, services or criminal knowledge, or clearly violates laws (e.g. cracked software, hacking tools).
+   - grey: the post does not clearly break the law but may enable crime, or legality/intent depends on context (e.g. account/credential sharing, game cheats).
+   - benign: no illegal or ethically questionable activity or facilitation (e.g. how-to guides on general topics, general forum questions).
+   - unclear: there is not enough context to confidently apply another label.
+4. Conclude with one of: 'crime', 'grey', 'benign', or 'unclear'.
+
+In the post, _URL_ stands for a removed link, _EMAIL_ for a removed e-mail address, _CREDENTIAL_ for a removed login (user name or e-mail address with a password; "_CREDENTIAL_ x 40" is a list of 40 logins), _HANDLE_ for a removed chat contact, _IP_ for a removed IP address ("_IP_ x 40" is a list of 40 addresses), and [...] marks where a long post was cut.
+
+Sub-forum: {subforum}
+Post Title: {title}
+Post Content: {text}
+
+Respond with ONLY the final label.

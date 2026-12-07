@@ -1,0 +1,5 @@
+Sub-forum: {subforum}
+Post Title: {title}
+Post Content: {text}
+
+Respond with ONLY the final label.

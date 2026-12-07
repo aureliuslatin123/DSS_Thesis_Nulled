@@ -1,0 +1,126 @@
+subforum,tier,certainty,reason
+MOBA Bots,grey,high,Game bots/cheats (Hoheisel: game cheats = grey)
+League of Legends,grey,low,Mixed: game discussion plus scripts/accounts/cheats
+Archive,unknown,high,Moved threads; original subforum lost
+Archived,unknown,high,Moved threads; original subforum lost
+"E-Books, Guides and Tutorials",grey,low,Mostly leaked paid guides (piracy); some plain how-tos
+Other Leaks,crime,medium,Leaked/nulled paid software and content (cracked software = crime)
+MMO Bots,grey,high,Game bots/cheats
+Miscellaneous,benign,medium,General off-topic content
+Malicious Software,crime,high,Malware distribution and discussion
+Combos,crime,medium,Combo lists = mass stolen credentials for credential stuffing
+Bot of Legends VIP Scripts,grey,high,Game cheat scripts
+PHP / CSS / Javascript,benign,medium,Programming discussion
+Monetizing Techniques,grey,low,Mixed: legitimate methods and fraud methods; check in Phase 3
+The Lounge,benign,high,Social chat
+Beginner Hacking,grey,medium,Dual-use hacking knowledge and questions
+Cracking Tools,crime,high,Tools for account cracking (hacking tools = crime)
+Configs,crime,high,Configs for credential-stuffing tools
+Hacking Tutorials,grey,low,Dual-use knowledge; could be crime under 'criminal knowledge'
+Clash of clans,grey,medium,Game hacks/bots/accounts
+LeagueSharp,grey,high,Game cheat platform
+Counter-Strike: Global Offensive,grey,medium,Game cheats/accounts
+Dumps,crime,high,Database dumps = stolen data
+Sellers Archive,grey,low,Archived marketplace threads; goods unknown
+Cracking Tutorials & Information,crime,medium,Teaching account cracking / credential stuffing
+Answered,unknown,medium,Status folder for moved threads; original subforum lost
+Other Games,grey,medium,Mostly game cheats/accounts on this forum
+Bot of Legends,grey,high,Game cheat platform
+FPS,grey,medium,Game cheats for shooters
+Advanced Hacking,crime,medium,Offensive hacking techniques and tools
+Requests,grey,medium,Requests for leaks/cracks/accounts
+Premium Sellers Archive,grey,low,Archived marketplace threads; goods unknown
+ MMO,grey,medium,Game cheats/accounts (name has a leading space in the data)
+Graphics,benign,high,Graphic design
+"Youtube, Twitter and FB Bots",grey,high,Platform-abuse bots (ToS violations; context-dependent)
+Music,benign,high,Off-topic media
+Exploits,crime,high,Exploit code and vulnerabilities for attacks
+Social Engineering,crime,medium,Mostly scam/manipulation methods
+EloBuddy,grey,high,Game cheat platform
+Introductions,benign,high,New member introductions
+Giveaways Archive,grey,low,Giveaways of accounts/keys; origin unclear
+Show Off,benign,medium,Showing own work/achievements
+C#,benign,high,Programming
+ World of Warcraft,grey,medium,Game cheats/bots/accounts (leading space in the data)
+YouTube,benign,medium,Video content discussion
+Bot of Legends Support,grey,high,Support for game cheat platform
+GFX Tutorials & Leaked Guides,grey,medium,Partly leaked paid guides (piracy)
+Buyers Archive,grey,low,Archived marketplace threads; goods unknown
+Visual Basic and .NET Framework,benign,high,Programming
+Video,benign,high,Off-topic media
+Website and Forum Hacking,crime,high,Attacking websites/forums
+Tutorials,grey,low,Parent forum unknown; check example titles
+Milestones & Achievements,benign,high,Forum social
+Anime & Manga,benign,high,Off-topic
+Cracking Support,grey,medium,Help with cracking tools
+Leaks,crime,medium,Leaked paid content/software
+Crypto Currencies,benign,medium,Cryptocurrency discussion
+Amazon,grey,low,Likely account/refund methods; check example titles
+Contests & Giveaways,benign,low,Forum contests; may include account giveaways
+Trading Station Archive,grey,low,Archived trading threads; goods unknown
+C/C++/Obj-C,benign,high,Programming
+Tools,grey,low,Parent forum unknown; check example titles
+Graphic Services,benign,high,Design services
+Feedback and Suggestions,benign,high,Site feedback
+Shells & Proxies,crime,medium,Web shells on compromised servers; proxies
+PHP/HTML/CSS/SQL Development,benign,high,Programming
+Netflix,grey,medium,Account sharing (Hoheisel: account/credential sharing = grey)
+Movie Watching Site Dumps,crime,medium,Dumps of accounts from streaming sites
+VIP General Chat,benign,high,Social chat
+HQ Lounge,benign,high,Social chat
+Solved,unknown,medium,Status folder for moved threads
+Accounts,grey,high,Account sharing/trading
+Reverse Engineering Guides and Tips,grey,medium,Dual-use; used for cracking software
+Support,benign,medium,Site support
+Resources,grey,low,Parent forum unknown; check example titles
+PlayStation ,benign,medium,Console discussion (trailing space in the data)
+Services,grey,low,Marketplace services; type unknown
+Rate My Graphic,benign,high,Design feedback
+General Chat,benign,high,Social chat
+Closed,unknown,medium,Status folder for moved threads
+C/C++ & Obj-C Programming,benign,high,Programming
+VIP Dumps,crime,high,Database dumps = stolen data
+Graphic Requests,benign,high,Design requests
+Products,grey,low,Marketplace products; type unknown
+Other Consoles,benign,medium,Console discussion
+Discussion,benign,low,Parent forum unknown
+VIP Leaks,crime,medium,Leaked paid content/software
+Secondary Sellers,grey,low,Marketplace; goods unknown
+Lua,benign,high,Programming
+Non-related,benign,high,Off-topic
+PlayStation Modding & Tutorials,grey,medium,Console modding/jailbreaking (context-dependent)
+"Java Language, JVM, and the JRE",benign,high,Programming
+Help,benign,medium,Site help
+Xbox 360 Tools,grey,medium,Console modding tools
+Xbox 360 Modding & Tutorials,grey,medium,Console modding
+Combos & Configs,crime,high,Stolen credential lists and stuffing configs
+Delphi,benign,high,Programming
+Buyers,grey,low,Marketplace; goods unknown
+Cracked Programs,crime,high,Cracked software
+Assembly Language and Programming,benign,high,Programming
+XBOX,benign,medium,Console discussion
+E-books / Monitizing Guides,grey,low,Leaked guides incl. monetizing methods
+PlayStation Game Saves,grey,low,Modified game saves (cheating)
+PlayStation Tools,grey,medium,Console modding tools
+Coding and Programming,benign,high,Programming
+PlayStation Support,benign,medium,Console help
+Currency Exchange,grey,low,User-to-user currency trading
+Scam reports,benign,high,Reporting scammers
+Marketplace Lobby,grey,low,Marketplace discussion
+Site Updates and Changes,benign,high,Staff announcements
+Trading Station,grey,low,Trading; goods unknown
+PHP Leaks / Downloads,crime,medium,Nulled (cracked) scripts
+PlayStation Hardware Customizations,grey,low,Hardware modding
+Xbox 360 Game Saves,grey,low,Modified game saves (cheating)
+Xbox 360 Support ,benign,medium,Console help (trailing space in the data)
+Releases,unknown,low,Only 3 authors; content unclear
+Private Crack List,crime,medium,Lists of cracked software/accounts
+Ban Appeals,benign,high,Moderation
+Staff Forum,benign,high,Staff (staff accounts are excluded anyway)
+Xbox 360 Hardware Customizations,grey,low,Hardware modding
+Virtual Game Items,grey,medium,Trading game items/accounts
+Maintenance Logging,benign,high,Staff logging
+.NET Leaks / Downloads,crime,medium,Nulled (cracked) software
+"Announcements, News & Informations",benign,high,Staff announcements
+Java Leaks / Downloads,crime,medium,Nulled (cracked) software
+C/C++ Leaks / Downloads,crime,medium,Nulled (cracked) software

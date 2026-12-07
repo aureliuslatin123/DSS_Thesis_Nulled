@@ -1,0 +1,45 @@
+# --- Data: never commit (raw dumps contain personal information) ---
+data/
+# Safety net: raw/intermediate data files anywhere in the repo
+*.csv
+*.gz
+*.parquet
+*.duckdb
+# Small hand-coded config tables ARE committed (e.g. forum tiers codebook)
+!config/*.csv
+
+# --- Results: large intermediate tables are not committed ---
+results/*.parquet
+
+# --- Secrets (API keys for the LLM labelling step) ---
+.env
+.env.*
+!.env.example
+*.key
+
+# --- Python environment and caches ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Editor / OS files ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# DuckDB spill-to-disk folder
+.tmp/
+
+# Reports from --sample test runs
+results/*_sample.md
+
+# VS Code workspace file
+*.code-workspace
+results/figures/*_sample.png
+
+# Post-hoc topic analysis: codebook, keyword rules and aggregate tables ARE committed
+!results/posthoc_topics/*.csv

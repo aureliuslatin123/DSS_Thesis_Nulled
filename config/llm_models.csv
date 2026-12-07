@@ -1,0 +1,6 @@
+key,provider,model_id,input_usd_per_mtok,output_usd_per_mtok,batch_price_factor,thinking,max_tokens,assumed_output_tokens,temperature_0,price_source,price_checked,note
+claude-haiku-5-5,anthropic,claude-haiku-5-5,0.10,0.50,0.5,disabled,64,10,no,https://platform.claude.com/docs/en/about-claude/pricing,2026-11-16,price for prompts up to 100K tokens
+claude-sonnet-5-5,anthropic,claude-sonnet-5-5,2.00,10.00,0.5,between_tools,64,10,no,https://platform.claude.com/docs/en/about-claude/pricing,2026-11-16,
+claude-opus-5-5,anthropic,claude-opus-5-5,4.00,20.00,0.5,always_on,1024,150,no,https://platform.claude.com/docs/en/about-claude/pricing,2026-11-16,thinking cannot be turned off; the 150 output tokens are a guess until measured
+gpt-4.1,openai,gpt-4.1,2.00,8.00,0.5,none,64,10,yes,https://developers.openai.com/api/docs/pricing,2026-11-16,model of Hoheisel et al.; price from third-party price lists and not yet checked on the official page; sending is not implemented
+gpt-4.1-mini,openai,gpt-4.1-mini,0.40,1.60,0.5,none,64,10,yes,https://developers.openai.com/api/docs/pricing,2026-11-16,price from third-party price lists and not yet checked on the official page; sending is not implemented
